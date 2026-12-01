@@ -3,16 +3,16 @@
   "sourcePrototype": "wugao-digital-museum",
   "assets": [
     {
-      "file": "transformer-2250kv-user-20261125b.glb",
+      "file": "transformer-2250kv-user-20261201.glb",
       "type": "model",
       "use": "设备模型·2250kV 工频试验变压器（当前）",
-      "note": "来自 model/2250kV工频实验变压器.glb（61 个网格 / 3,835,355 三角面，源文件 332.9 MB）；保留全部内容，含 对象001 航测地面，按材质签名去重，合并为 2250kV工频实验变压器 + env-others 2 个节点。Blender 1024 WebP 导出 31.48 MB，optimize-glb 重新 Draco 后 25.33 MB；最终 3,789,911 三角面（Draco 量化后丢弃 45,444 个退化面），65 材质/贴图。原 GLB 未修改。"
+      "note": "来自 model/2250kV工频实验变压器.FBX（139.75 MB）的新版导出 GLB（31.50 MB，2026-12-01）；optimize-glb 贴图 1024 WebP + Draco 后 14.13 MB；最终 3,817,778 三角面，40 材质/贴图，112 节点；重组为 2250kV工频实验变压器（61 个设备网格）与 env-others（49 个环境网格）两个场景根，focusNodeNames 指向设备根。"
     },
     {
-      "file": "generator-5400kv-user-20261125b.glb",
+      "file": "generator-5400kv-user-20261201.glb",
       "type": "model",
       "use": "设备模型·5400kV 冲击电压发生器（当前）",
-      "note": "来自 model/5400kV冲击电压发生器.glb（698 个网格 / 2,537,276 三角面，源文件 238.1 MB）；保留全部内容，含 WGS_DT 输电塔与 对象002 环境体，合并 14 个配置部件节点 + env-others 共 15 节点。Blender 1024 WebP 导出 25.17 MB，optimize-glb 后 21.82 MB；最终 2,525,829 三角面（丢弃 11,447 个退化面），162 图元，66 材质/贴图。"
+      "note": "来自 model/5400kV冲击电压发生器-01.FBX（136.65 MB，2026-12-01）；Blender 按 14 个配置部件前缀合并为 1F–10F + WK_0001–0004 + env-others 共 15 节点；贴图 1024 WebP，optimize-glb Draco 后 13.78 MB；最终 2,556,651 三角面，53 材质/贴图，150 图元。"
     },
     {
       "file": "wugao-site-full-v20261125b.glb",

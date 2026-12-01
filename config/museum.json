@@ -80,7 +80,7 @@
       "poster": "content/image-2250kv-overview-2025-v20260922.jpg",
       "source": {
         "kind": "gltf",
-        "url": "content/transformer-2250kv-user-20261125b.glb"
+        "url": "content/transformer-2250kv-user-20261201.glb"
       },
       "camera": {
         "position": [
@@ -108,7 +108,7 @@
       "poster": "content/model-generator-5400kv-v20260922.jpg",
       "source": {
         "kind": "gltf",
-        "url": "content/generator-5400kv-user-20261125b.glb"
+        "url": "content/generator-5400kv-user-20261201.glb"
       },
       "camera": {
         "position": [
@@ -124,6 +124,22 @@
         "minDistance": 5,
         "maxDistance": 180
       },
+      "focusNodeNames": [
+        "5400kV冲击电压发生器WK_0002",
+        "5400kV冲击电压发生器WK_0004",
+        "5400kV冲击电压发生器10F",
+        "5400kV冲击电压发生器9F",
+        "5400kV冲击电压发生器8F",
+        "5400kV冲击电压发生器7F",
+        "5400kV冲击电压发生器6F",
+        "5400kV冲击电压发生器5F",
+        "5400kV冲击电压发生器4F",
+        "5400kV冲击电压发生器3F",
+        "5400kV冲击电压发生器2F",
+        "5400kV冲击电压发生器1F",
+        "5400kV冲击电压发生器WK_0003",
+        "5400kV冲击电压发生器WK_0001"
+      ],
       "explosion": {
         "mode": "grouped",
         "order": "outside-in",
