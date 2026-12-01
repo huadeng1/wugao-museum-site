@@ -1,7 +1,7 @@
 {
-  "name": "XXX所数字博物馆",
-  "short_name": "XXX所",
-  "description": "XXX所的户外试验场三维场地与试验设备数字展陈。",
+  "name": "武高所数字博物馆",
+  "short_name": "武高所",
+  "description": "武高所的户外试验场三维场地与试验设备数字展陈。",
   "lang": "zh-CN",
   "dir": "ltr",
   "start_url": "./",

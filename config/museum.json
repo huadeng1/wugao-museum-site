@@ -1,13 +1,13 @@
 {
   "version": 1,
   "site": {
-    "name": "XXX所数字博物馆",
+    "name": "武高所数字博物馆",
     "defaultRoute": "/map/wugao"
   },
   "maps": [
     {
       "id": "wugao",
-      "name": "XXX研究院（XX分院）",
+      "name": "中国电力科学研究院（武汉分院）",
       "level": "全域视角",
       "basemap": {
         "kind": "tiles",
@@ -56,11 +56,11 @@
         "lat": 30.511084,
         "spanMeters": 1100
       },
-      "description": "XXX所（XXX研究院）位于武汉市洪山区。",
+      "description": "武高所（中国电力科学研究院）位于武汉市洪山区。",
       "points": [
         {
           "id": "roam",
-          "label": "XXX研究院（XX分院）",
+          "label": "中国电力科学研究院（武汉分院）",
           "description": "进入院区真实全景漫游",
           "lng": 114.398134,
           "lat": 30.510199,
@@ -420,7 +420,7 @@
   "panoramas": [
     {
       "id": "wugao-720yun",
-      "name": "XXX研究院（XX分院）",
+      "name": "中国电力科学研究院（武汉分院）",
       "embedUrl": "https://www.720yun.com/vr/054je0ka5u7",
       "description": "院区真实全景漫游。",
       "hotspots": []
@@ -485,7 +485,7 @@
       "kind": "image",
       "url": "content/image-2250kv-summer-1999-v20260922.jpg",
       "thumb": "content/thumbs/image-2250kv-summer-1999-v20260922.jpg",
-      "description": "拍摄于 1999 年夏，成套装置在XXX所户外试验场运行时期的历史影像。",
+      "description": "拍摄于 1999 年夏，成套装置在武高所户外试验场运行时期的历史影像。",
       "source": {
         "path": "六、附件图片/核心物项/3-夏日的2250kV工频试验成套装置（拍摄于1999年）.png",
         "dossier": "六、附件图片"
@@ -793,7 +793,7 @@
   ],
   "siteModel": {
     "id": "wugao-field",
-    "name": "XXX所户外试验场",
+    "name": "武高所户外试验场",
     "summary": "",
     "poster": "content/model-wugao-site-v20260923.jpg",
     "source": {
