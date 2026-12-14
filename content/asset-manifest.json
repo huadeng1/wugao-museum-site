@@ -21,16 +21,16 @@
       "note": "来自 model/武高所库外试验场1211.FBX（403.45 MB，2,372 个网格 / 8,929,804 三角面）；保留全部内容，按 5 个家族 + env-others 合并为 6 个节点。Blender 导出 623.64 MB，optimize-glb 清理冗余 UV/顶点色、去重材质、贴图 WebP 1536 (q=90) 并 20-bit Draco 后 59.04 MB；最终 8,929,804 三角面，349 图元，300 材质，296 贴图。"
     },
     {
-      "file": "model-wugao-site-v20260923.jpg",
+      "file": "model-wugao-site-v20261214.jpg",
       "type": "image",
-      "use": "库外试验场海报（无 WebGL / 加载中的兜底图）",
-      "note": "由 scripts/capture-model-posters.mjs 截取纯三维画布生成，不包含标题、工具、标记或设备卡片"
+      "use": "户外试验场海报（无 WebGL / 加载中 / 列表卡封面图）",
+      "note": "由新版场地模型（wugao-site-full-v20261214.glb）纯三维画布截取生成，不包含标题、工具、标记或设备卡片"
     },
     {
-      "file": "model-generator-5400kv-v20260922.jpg",
+      "file": "model-generator-5400kv-v20261214.jpg",
       "type": "image",
       "use": "5400kV 冲击电压发生器海报",
-      "note": "由 scripts/capture-model-posters.mjs 截取本站真实渲染画面生成"
+      "note": "由新版 5400kV 冲击电压发生器模型（generator-5400kv-user-20261201.glb）纯三维画布截取生成"
     },
     {
       "file": "image-2250kv-overview-2025-v20260922.jpg",

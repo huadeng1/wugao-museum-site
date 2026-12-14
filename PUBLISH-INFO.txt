@@ -1,8 +1,8 @@
-发布时间: 2026-12-14 15:33:53 +08:00
-镜像 tag: release-20261214153352
-sw BUILD: 20261214153352
+发布时间: 2026-12-14 15:45:25 +08:00
+镜像 tag: release-20261214154525
+sw BUILD: 20261214154525
 源仓库提交: bb2d7451
-index.html sha256: 7abc00b7977bf7c98e3bd8c8cec62086a94df3ffcbdc6b5617c53c42d755d667
+index.html sha256: bdff8bffb87294b17d298f37f1eed0cba395a03d38eeaca42bed522461921919
 文件数: 284
-上一版 tag: release-20261209163445
+上一版 tag: release-20261214153352
 回滚: git push --force origin release-<旧stamp>:main   # 在 D:\Code\digital-museum-app\precision\deploy\.publish 里执行

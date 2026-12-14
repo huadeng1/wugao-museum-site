@@ -105,7 +105,7 @@
       "id": "generator",
       "name": "5400kV 冲击电压发生器",
       "summary": "",
-      "poster": "content/model-generator-5400kv-v20260922.jpg",
+      "poster": "content/model-generator-5400kv-v20261214.jpg",
       "source": {
         "kind": "gltf",
         "url": "content/generator-5400kv-user-20261201.glb"
@@ -795,7 +795,7 @@
     "id": "wugao-field",
     "name": "中国电科院武汉院区户外试验场",
     "summary": "",
-    "poster": "content/model-wugao-site-v20260923.jpg",
+    "poster": "content/model-wugao-site-v20261214.jpg",
     "source": {
       "kind": "gltf",
       "url": "content/wugao-site-full-v20261214.glb"
