@@ -3,10 +3,10 @@
   "sourcePrototype": "wugao-digital-museum",
   "assets": [
     {
-      "file": "transformer-2250kv-user-20261201.glb",
+      "file": "transformer-2250kv-user-20261216.glb",
       "type": "model",
       "use": "设备模型·2250kV 工频试验变压器（当前）",
-      "note": "来自 model/2250kV工频实验变压器.FBX（139.75 MB）的新版导出 GLB（31.50 MB，2026-12-01）；optimize-glb 贴图 1024 WebP + Draco 后 14.13 MB；最终 3,817,778 三角面，40 材质/贴图，112 节点；重组为 2250kV工频实验变压器（61 个设备网格）与 env-others（49 个环境网格）两个场景根，focusNodeNames 指向设备根。"
+      "note": "来自 model/2250kV工频实验变压器1216.FBX（132.61 MB，110 个网格 / 3,827,172 三角面）；按 2250kV工频实验变压器（61 个设备网格）与 env-others（49 个环境网格）合并为 2 个节点；optimize-glb 清理冗余 UV、贴图 1024 WebP (q=90) + 16-bit Draco 后 14.33 MB；最终 3,827,172 三角面，40 材质/贴图，40 图元。"
     },
     {
       "file": "generator-5400kv-user-20261201.glb",
@@ -15,10 +15,10 @@
       "note": "来自 model/5400kV冲击电压发生器-01.FBX（136.65 MB，2026-12-01）；Blender 按 14 个配置部件前缀合并为 1F–10F + WK_0001–0004 + env-others 共 15 节点；贴图 1024 WebP，optimize-glb Draco 后 13.78 MB；最终 2,556,651 三角面，53 材质/贴图，150 图元。"
     },
     {
-      "file": "wugao-site-full-v20261214.glb",
+      "file": "wugao-site-full-v20261216.glb",
       "type": "model",
       "use": "设备模型入口·中国电科院武汉院区户外试验场高细节版",
-      "note": "来自 model/武高所库外试验场1211.FBX（403.45 MB，2,372 个网格 / 8,929,804 三角面）；保留全部内容，按 5 个家族 + env-others 合并为 6 个节点。Blender 导出 623.64 MB，optimize-glb 清理冗余 UV/顶点色、去重材质、贴图 WebP 1536 (q=90) 并 20-bit Draco 后 59.04 MB；最终 8,929,804 三角面，349 图元，300 材质，296 贴图。"
+      "note": "来自 model/武高所户外试验场1216.FBX（405.41 MB，2,372 个网格 / 8,929,804 三角面）；保留全部内容，按 5 个家族 + env-others 合并为 6 个节点。Blender 导出 625.65 MB，optimize-glb 清理冗余 UV/顶点色、去重材质、贴图 WebP 1536 (q=90) 并 20-bit Draco 后 59.45 MB；最终 8,929,804 三角面，374 图元，325 材质，321 贴图。"
     },
     {
       "file": "model-wugao-site-v20261214.jpg",

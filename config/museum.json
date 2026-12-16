@@ -80,7 +80,7 @@
       "poster": "content/image-2250kv-overview-2025-v20260922.jpg",
       "source": {
         "kind": "gltf",
-        "url": "content/transformer-2250kv-user-20261201.glb"
+        "url": "content/transformer-2250kv-user-20261216.glb"
       },
       "camera": {
         "position": [
@@ -798,7 +798,7 @@
     "poster": "content/model-wugao-site-v20261214.jpg",
     "source": {
       "kind": "gltf",
-      "url": "content/wugao-site-full-v20261214.glb"
+      "url": "content/wugao-site-full-v20261216.glb"
     },
     "camera": {
       "position": [
